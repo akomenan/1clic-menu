@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr">
+  <head><script>/* Évite l'écran blanc quand Chrome traduit la page (React + nœuds texte remplacés) */
+(function(){if(typeof Node!=='function'||!Node.prototype)return;var r=Node.prototype.removeChild;
+Node.prototype.removeChild=function(c){if(c.parentNode!==this){if(c.parentNode){return r.call(c.parentNode,c)}return c}return r.apply(this,arguments)};
+var i=Node.prototype.insertBefore;Node.prototype.insertBefore=function(n,ref){if(ref&&ref.parentNode!==this){return this.appendChild(n)}return i.apply(this,arguments)};})();</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#14100d" />
+    <meta name="description" content="Menu de restaurant par QR code" />
+    <link rel="icon" type="image/svg+xml" href="/menu-qr/favicon.svg" />
+    <title>Menu QR</title>
+    <script type="module" crossorigin src="/menu-qr/assets/index-DpHrG_pm.js"></script>
+    <link rel="modulepreload" crossorigin href="/menu-qr/assets/rolldown-runtime-Dl_DZoUm.js">
+    <link rel="modulepreload" crossorigin href="/menu-qr/assets/supabase-CPL56P7P.js">
+    <link rel="stylesheet" crossorigin href="/menu-qr/assets/index-DJr3yS1b.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
