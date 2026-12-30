@@ -1,0 +1,22 @@
+{
+  "name": "1Clic Menu",
+  "short_name": "1Clic Menu",
+  "lang": "fr",
+  "start_url": "/1clic-menu/",
+  "scope": "/1clic-menu/",
+  "display": "standalone",
+  "background_color": "#14100d",
+  "theme_color": "#14100d",
+  "icons": [
+    {
+      "src": "/1clic-menu/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/1clic-menu/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
